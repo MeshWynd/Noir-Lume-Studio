@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio — Noir & Lume Studio</title>
+<meta name="description" content="Browse our masonry portfolio of weddings, films, and commercial photography.">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/pages.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+<div class="grain"></div>
+<div class="cursor"></div>
+<div class="cursor-dot"></div>
+<div id="loader"><div class="loader-mark"><span>Noir&nbsp;&amp;&nbsp;Lume</span></div><div class="loader-bar"></div></div>
+
+<nav class="nav">
+  <a href="index.html" class="nav-logo">Noir&nbsp;<span>&amp; Lume</span></a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="services.html">Services</a></li>
+    <li><a href="portfolio.html" class="active">Portfolio</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+  <div style="display:flex;align-items:center;gap:18px;">
+  <div class="nav-right">
+  <a href="contact.html" class="nav-cta">Book a Shoot</a>
+  <button class="theme-toggle" aria-label="Toggle theme"><i class="fa-solid fa-sun"></i></button>
+  <button class="nav-burger" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+  </div>
+</nav>
+
+<header class="page-header" style="min-height:48vh;">
+  <div class="page-header-bg"><img src="https://images.unsplash.com/photo-1469371670807-013ccf25f16a?auto=format&fit=crop&w=1800&q=80" alt="Portfolio hero"></div>
+  <div class="wrap page-header-content">
+    <p class="eyebrow">Selected Work</p>
+    <h1>The <em>Portfolio.</em></h1>
+    <p class="crumbs"><span>Home</span> / Portfolio</p>
+  </div>
+</header>
+
+<section class="section-tight" style="padding-top:40px;">
+  <div class="wrap">
+    <div class="filter-row reveal">
+      <button class="filter-btn active" data-filter="all">All Work</button>
+      <button class="filter-btn" data-filter="wedding">Weddings</button>
+      <button class="filter-btn" data-filter="prewedding">Pre-Wedding</button>
+      <button class="filter-btn" data-filter="event">Events</button>
+      <button class="filter-btn" data-filter="commercial">Commercial</button>
+      <button class="filter-btn" data-filter="product">Product</button>
+      <button class="filter-btn" data-filter="aerial">Aerial</button>
+    </div>
+
+    <div class="masonry">
+      <div class="m-item tall reveal" data-cat="wedding" data-title="Aanya & Rohan — Udaipur" data-full="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1400&q=85">
+        <img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=700&q=80" alt="Wedding photography Udaipur"><div class="m-overlay"><span class="cat">Wedding</span><h5>Aanya &amp; Rohan, Udaipur</h5></div>
+      </div>
+      <div class="m-item reveal" data-cat="product" data-title="Studio Product Set" data-full="https://images.unsplash.com/photo-1505236858219-8359eb29e329?auto=format&fit=crop&w=1400&q=85">
+        <img src="https://images.unsplash.com/photo-1505236858219-8359eb29e329?auto=format&fit=crop&w=700&q=80" alt="Product photography"><div class="m-overlay"><span class="cat">Product</span><h5>Studio Product Set</h5></div>
+      </div>
+      <div class="m-item short reveal" data-cat="prewedding" data-title="Meera & Karan — Goa" data-full="https://images.unsplash.com/photo-1537633552985-df8429e8048b?auto=format&fit=crop&w=1400&q=85">
+        <img src="https://images.unsplash.com/photo-1537633552985-df8429e8048b?auto=format&fit=crop&w=700&q=80" alt="Pre-wedding shoot Goa"><div class="m-overlay"><span class="cat">Pre-Wedding</span><h5>Meera &amp; Karan, Goa</h5></div>
+      </div>
+      <div class="m-item tall reveal" data-cat="aerial" data-title="Venue Flyover — Jaipur" data-full="https://images.unsplash.com/photo-1473968512647-3e447244af8f?auto=format&fit=crop&w=1400&q=85">
+        <img src="https://images.unsplash.com/photo-1473968512647-3e447244af8f?auto=format&fit=crop&w=700&q=80" alt="Drone aerial venue shot"><div class="m-overlay"><span class="cat">Aerial</span><h5>Venue Flyover, Jaipur</h5></div>
+        <div class="play-badge"><i class="fa-solid fa-play"></i></div>
+      </div>
+      <div class="m-item reveal" data-cat="event" data-title="Sangeet Night" data-full="https://images.unsplash.com/photo-1532712938310-34cb3982ef74?auto=format&fit=crop&w=1400&q=85">
+        <img src="https://images.unsplash.com/photo-1532712938310-34cb3982ef74?auto=format&fit=crop&w=700&q=80" alt="Sangeet event coverage"><div class="m-overlay"><span class="cat">Event</span><h5>Sangeet Night</h5></div>
+      </div>
+      <div class="m-item short reveal" data-cat="commercial" data-title="Devika Studios Campaign" data-full="https://images.unsplash.com/photo-1556761175-5973dc0f32e7?auto=format&fit=crop&w=1400&q=85">
+        <img src="https://images.unsplash.com/photo-1556761175-5973dc0f32e7?auto=format&fit=crop&w=700&q=80" alt="Commercial campaign shoot"><div class="m-overlay"><span class="cat">Commercial</span><h5>Devika Studios Campaign</h5></div>
+      </div>
+      <div class="m-item tall reveal" data-cat="wedding" data-title="Ritika & Dev — Jaipur" data-full="https://images.unsplash.com/photo-1606800052052-a08af7148866?auto=format&fit=crop&w=1400&q=85">
+        <img src="https://images.unsplash.com/photo-1606800052052-a08af7148866?auto=format&fit=crop&w=700&q=80" alt="Wedding photography Jaipur"><div class="m-overlay"><span class="cat">Wedding</span><h5>Ritika &amp; Dev, Jaipur</h5></div>
+      </div>
+      <div class="m-item reveal" data-cat="wedding" data-title="Wedding Ring Detail" data-full="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=1400&q=85">
+        <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=700&q=80" alt="Wedding ring detail shot"><div class="m-overlay"><span class="cat">Wedding</span><h5>Ring Detail</h5></div>
+      </div>
+      <div class="m-item short reveal" data-cat="prewedding" data-title="Sara & Ayaan — Mountains" data-full="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=1400&q=85">
+        <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=700&q=80" alt="Pre-wedding mountain shoot"><div class="m-overlay"><span class="cat">Pre-Wedding</span><h5>Sara &amp; Ayaan</h5></div>
+      </div>
+      <div class="m-item tall reveal" data-cat="commercial" data-title="Editorial Lookbook" data-full="https://images.unsplash.com/photo-1583939003579-730e3918a45a?auto=format&fit=crop&w=1400&q=85">
+        <img src="https://images.unsplash.com/photo-1583939003579-730e3918a45a?auto=format&fit=crop&w=700&q=80" alt="Editorial fashion lookbook"><div class="m-overlay"><span class="cat">Commercial</span><h5>Editorial Lookbook</h5></div>
+      </div>
+      <div class="m-item reveal" data-cat="event" data-title="Corporate Gala" data-full="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=1400&q=85">
+        <img src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=700&q=80" alt="Corporate gala event"><div class="m-overlay"><span class="cat">Event</span><h5>Corporate Gala</h5></div>
+      </div>
+      <div class="m-item short reveal" data-cat="aerial" data-title="Coastal Aerial — Goa" data-full="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1400&q=85">
+        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=700&q=80" alt="Coastal aerial drone shot"><div class="m-overlay"><span class="cat">Aerial</span><h5>Coastal Aerial, Goa</h5></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CINEMATIC VIDEO -->
+<section class="section-tight">
+  <div class="wrap">
+    <p class="eyebrow">Watch</p>
+    <h2 style="margin-bottom:10px;">A Feature <em>Film.</em></h2>
+    <div class="cine-section reveal">
+      <img src="https://images.unsplash.com/photo-1606216794074-735e91aa2c92?auto=format&fit=crop&w=1600&q=80" alt="Cinematic wedding film still">
+      <div class="cine-overlay">
+        <button class="cine-play" aria-label="Play film"><i class="fa-solid fa-play"></i></button>
+        <p style="font-family:var(--mono); font-size:.75rem; letter-spacing:.15em; text-transform:uppercase;">Aanya &amp; Rohan — The Film (04:12)</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BEFORE / AFTER -->
+<section class="section">
+  <div class="wrap">
+    <p class="eyebrow">Editing Craft</p>
+    <h2 style="margin-bottom:40px;">Before &amp; <em>After.</em></h2>
+    <div class="ba-wrap reveal">
+      <img class="ba-before" src="https://images.unsplash.com/photo-1469371670807-013ccf25f16a?auto=format&fit=crop&w=1400&q=60&sat=-100" alt="Before color grading">
+      <img class="ba-after" src="https://images.unsplash.com/photo-1469371670807-013ccf25f16a?auto=format&fit=crop&w=1400&q=80" alt="After color grading">
+      <div class="ba-slider"><div class="ba-handle"><i class="fa-solid fa-arrows-left-right"></i></div></div>
+      <span class="ba-label before">Before</span>
+      <span class="ba-label after">After</span>
+    </div>
+  </div>
+</section>
+
+<div class="lightbox">
+  <button class="lb-close" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
+  <button class="lb-prev" aria-label="Previous"><i class="fa-solid fa-chevron-left"></i></button>
+  <div class="lb-media"></div>
+  <button class="lb-next" aria-label="Next"><i class="fa-solid fa-chevron-right"></i></button>
+  <p class="lb-caption"></p>
+</div>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-top">
+      <div><p class="footer-brand">Noir &amp; <span>Lume</span></p><p style="max-width:280px; margin-top:16px;">A cinematic studio for weddings, brands, and the moments between.</p>
+        <div class="socials" style="margin-top:24px;"><a href="#"><i class="fa-brands fa-instagram"></i></a><a href="#"><i class="fa-brands fa-pinterest-p"></i></a><a href="#"><i class="fa-brands fa-vimeo-v"></i></a><a href="#"><i class="fa-brands fa-youtube"></i></a></div>
+      </div>
+      <div class="footer-cols">
+        <div class="footer-col"><h5>Studio</h5><a href="about.html">About</a><a href="services.html">Services</a><a href="portfolio.html">Portfolio</a><a href="contact.html">Contact</a></div>
+        <div class="footer-col"><h5>Contact</h5><p>hello@noirandlume.studio</p><p>+91 98765 43210</p><p>Bandra, Mumbai, IN</p></div>
+      </div>
+    </div>
+    <div class="footer-bottom"><p>© 2026 Noir &amp; Lume Studio. All rights reserved.</p><p>Crafted with light &amp; patience.</p></div>
+  </div>
+</footer>
+
+<a href="https://wa.me/919876543210" class="whatsapp-float" target="_blank" aria-label="Chat on WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+<script src="assets/main.js"></script>
+</body>
+</html>
